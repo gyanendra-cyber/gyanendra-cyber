@@ -1,6 +1,6 @@
 <!-- CYBERSECURITY PROFILE BANNER -->
 <p align="center">
-  <img src="./cyber-banner.png" width="100%" alt="Gyanendra Sarswati Cybersecurity Banner"/>
+  <img src="./cyber-banner.png.png" width="100%" alt="Gyanendra Sarswati Cybersecurity Banner"/>
 </p>
 
 <h1 align="center">👋 Hi, I'm Gyanendra Sarswati</h1>
