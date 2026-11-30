@@ -41,8 +41,8 @@
 - 🤝 Open to learning opportunities and collaboration.
 
 <p align="center">
-  <a href="https://github.com/gyanendra-cyber/gyanendra-cyber-portfolio">
-    <img src="https://img.shields.io/badge/Visit_My-Portfolio-00BFFF?style=for-the-badge&logo=github"/>
+  <a href="https://gyanendra-cyber.github.io/gyanendra-cyber-portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_VISIT_MY_PORTFOLIO-00BFFF?style=for-the-badge&logo=github&logoColor=white" alt="Visit My Portfolio"/>
   </a>
 </p>
 
